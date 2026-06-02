@@ -5,6 +5,7 @@ import { Problem } from "./components/Problem";
 import { Value } from "./components/Value";
 import { Requirements } from "./components/Requirements";
 import { Development } from "./components/Development";
+import { UsabilityTesting } from "./components/UsabilityTesting";
 import { Conclusions } from "./components/Conclusions";
 import { EmptySection } from "./components/EmptySection";
 
@@ -33,13 +34,7 @@ function App() {
         <Requirements />
         <Development />
 
-        <EmptySection
-          id="pruebas"
-          number="07"
-          eyebrow="Pruebas de usabilidad"
-          title="Sección reservada."
-          hint="Los hallazgos y resultados de las sesiones de prueba se documentarán aquí una vez consolidados."
-        />
+        <UsabilityTesting />
         <Conclusions />
         <EmptySection
           id="anexos"
